@@ -1,0 +1,20 @@
+{
+  "name": "datasetsml",
+  "package": "DatasetsML",
+  "version": "1.0.0",
+  "title": "مكتبة datasetsml للغة APL",
+  "description": "مكتبة datasetsml للغة APL. كلمات عربية للغة APL تلف حزمة DatasetsML.",
+  "entry": "datasetsml_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "DatasetsML"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "datasetsml"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-datasetsml"
+}
